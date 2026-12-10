@@ -1,0 +1,22 @@
+{
+  "name": "Ocrproof",
+  "short_name": "Ocrproof",
+  "description": "디지털화 OCR 결과 검수 대장을 여덟 신호로 판정해 문자오류율·표본·줄과 표·신뢰도·후보정·출력형식·원본 연결·개인정보의 빈 자리를 짚습니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef1f2",
+  "theme_color": "#22333a",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
